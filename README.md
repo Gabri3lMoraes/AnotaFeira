@@ -1,50 +1,98 @@
-# Welcome to your Expo app 👋
+🛒 Feira Fácil
+Aplicativo de Lista de Compras Inteligente (React Native + Expo)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+O Feira Fácil é um aplicativo mobile desenvolvido em React Native com o objetivo de facilitar o processo de compras em supermercados e feiras. Ele permite montar listas completas, marcar itens comprados, salvar feiras finalizadas e manter um histórico organizado.
 
-## Get started
+✨ Funcionalidades Principais
+📋 Lista completa de produtos
 
-1. Install dependencies
+O app possui uma lista pré-definida com dezenas de produtos organizados por categorias como:
 
-   ```bash
-   npm install
-   ```
+Alimentos
 
-2. Start the app
+Verduras e legumes
 
-   ```bash
-   npx expo start
-   ```
+Bebidas
 
-In the output, you'll find options to open the app in a
+Higiene pessoal
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+Limpeza
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+Frios e congelados
 
-## Get a fresh project
+Padaria
 
-When you're ready, run:
+Mercearia
+E muito mais — todos com ícones representativos.
 
-```bash
-npm run reset-project
-```
+🛍️ Criar uma nova feira
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+O usuário seleciona os produtos desejados e cria sua lista de compras personalizada.
 
-## Learn more
+✔️ Marcar itens como comprados
 
-To learn more about developing your project with Expo, look at the following resources:
+A lista é interativa: ao tocar no item, ele é marcado como concluído.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+📦 Registro de Feiras Finalizadas
 
-## Join the community
+Ao finalizar uma feira, o aplicativo salva automaticamente o histórico em:
 
-Join our community of developers creating universal apps.
+👉 Registro de Feira
+Lá o usuário pode consultar todas as compras anteriores, incluindo data e produtos adquiridos.
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+🏪 Seleção de Mercado
+
+Antes de iniciar uma feira, o usuário escolhe o mercado de destino.
+
+Lista atual
+
+Histórico de feiras
+
+Último mercado selecionado
+
+🛠️ Tecnologias Utilizadas
+
+React Native
+
+Expo
+
+AsyncStorage
+
+React Hooks (useState, useEffect)
+
+JavaScript ES6+
+
+Styled Components (se estiver usando – posso adicionar ou remover)
+
+React Navigation (caso esteja usando — posso ajustar)
+
+📱 Demonstração
+
+## 🎥 Demonstração
+
+![Demo do App](../Meuanotador/assets/preview.gif)
+
+🧪 Como Rodar o Projeto
+# Instale as dependências
+npm install
+
+# Inicie o aplicativo
+npx expo start
+
+
+Use o app Expo Go para testar no celular.
+
+🤝 Contribuições
+
+Contribuições são muito bem-vindas!
+Sinta-se à vontade para abrir issues, adicionar melhorias ou criar pull requests.
+
+📄 Licença
+
+Este projeto está sob a licença MIT.
+Você pode utilizar, modificar e distribuir como desejar.
+
+👨‍💻 Autor
+
+Gabriel Moraes
+Desenvolvedor Mobile • Apaixonado por tecnologia • Criador do Feira Fácil
